@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "把中文单文件HTML报告导出为高质量A4 PDF，基于Windows端Chrome headless：中文不乱码、卡片背景色保留、分页干净，产出可直接微信发送。触发词：做成PDF、导出PDF、HTML转PDF。"
+}
